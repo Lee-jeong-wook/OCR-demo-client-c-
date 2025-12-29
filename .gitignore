@@ -1,0 +1,83 @@
+# =========================
+# Build results
+# =========================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Rider / JetBrains
+# =========================
+.idea/
+*.sln.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# =========================
+# NuGet
+# =========================
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+.nuget/packages/
+
+# =========================
+# Publish output
+# =========================
+publish/
+wwwroot/
+
+# =========================
+# ASP.NET Core
+# =========================
+appsettings.*.json
+!appsettings.json
+
+# =========================
+# Secrets
+# =========================
+secrets.json
+*.pfx
+*.pem
+*.key
+
+# =========================
+# Test results
+# =========================
+TestResults/
+*.trx
+*.coverage
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Tools
+# =========================
+_ReSharper*/
+*.DotSettings.user
